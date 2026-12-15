@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "adae152c03fd6f80",
+        "id": "17761817b5144602",
         "type": "tabs",
         "children": [
           {
-            "id": "53c77a87784d2544",
+            "id": "f492607d199a4766",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -76,7 +76,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 374.358097076416
+    "width": 200
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -178,7 +178,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 233.30908203125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -196,39 +196,40 @@
   "active": "f355e3a0f137cf40",
   "lastOpenFiles": [
     "conflict-files-obsidian-git.md",
-    "1-SOURCES/Commentaries/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ།.md",
-    "1-SOURCES/Commentaries/ཆོས་མངོན་པའི་མཛོད་ཀྱི་འགྲེལ་བཤད་ཉེ་བར་མཁོ་བ།.md",
-    "Untitled 2.base",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
-    "Untitled 1.base",
+    "0-INBOX/TOC/toc-tree-mngon-rgyan.before-shad.md",
+    "0-INBOX/TOC/toc-tree-qc-source-mngon-rgyan.md",
+    "0-INBOX/TOC/toc-tree-qc-mngon-rgyan.md",
+    "0-INBOX/TOC/toc-tree-mngon-rgyan.md",
     "1-SOURCES/Commentaries/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།.md",
-    "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་ཊཱིཀྐ་རྒྱལ་བ་སྲས་བཅས་འཕཌ་ཚོགས་ཐམས་ཅད་ཀྱི་དགོངས་དོན་གསལ་བར་བྱེད་པའི་ཉི་མ།.md",
-    "1-SOURCES/Commentaries/མངོན་པ་མཛོད་ཀྱི་འགྲེལ་པ་ཆོས་མངོན་རྒྱ་མཚོའི་སྙིང་པོ།.md",
-    "1-SOURCES/Commentaries/མངོན་པ་མཛོད་ཀྱི་རྣམ་བཤད་ཐར་ལམ་གསལ་བྱེད།.md",
-    "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་དཀའ་གནས་ལེགས་པར་བཤད་པ་ནོར་བུའི་བང་མཛོད།.md",
-    "1-SOURCES/Commentaries/ཆོས་མངོན་པའི་མཛོད་ཀྱི་མཆན་འགྲེལ་དབྱིག་གཉེན་དགོངས་པ་གསལ་བའི་སྒྲོན་མེ།.md",
-    "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།.md",
-    "1-SOURCES/Commentaries/མཛོད་ཀྱི་ཊཱིཀྐ་རྒྱལ་བ་སྲས་བཅས་འཕཌ་ཚོགས་ཐམས་ཅད་ཀྱི་དགོངས་དོན་གསལ་བར་བྱེད་པའི་ཉི་མ།.md",
-    "1-SOURCES/Commentaries/ཆོས་མངོན་པའི་མཛོད་ཀྱི་བཤད་པ།.md",
-    "1-SOURCES/Commentaries/ཤེས་རབ་སྙིང་པོའི་འགྲེལ་པ་དོན་གསལ་ནོར་བུའི་འོད།རྩ་བ།.md",
-    "1-SOURCES/Text/ཆོས་མངོན་པ་མཛོད།.md",
-    "0-INBOX/raw-data/ཆོས་མངོན་པའི་མཛོད་ས་བཅད་དུམ་མཚམས།.md",
-    "2026-10-02.md",
-    "Untitled.base",
-    "1-SOURCES/Commentaries/མཛོད་ཊཱིཀ་ཐར་ལམ་གསལ་བྱེད།.md",
-    "1-SOURCES/Commentaries/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན། སྨད་ཆ།.md",
-    "1-SOURCES/Commentaries/ཆོས་མངོན་པའི་མཛོད་ཀྱི་བཤད་པ། སྨད་ཆ།.md",
-    "0-INBOX/temp/ཆོས་མངོན་པའི་མཛོད་ཀྱི་བཤད་པ། སྨད་ཆ།.stage2.md",
+    "0-INBOX/TOC/toc-enumerations-mngon-rgyan.md",
     "0-INBOX/ཆོས་མངོན་པའི་མཛོད་ཀྱི་བཤད་པ། སྨད་ཆ།.stage2.md",
-    "0-INBOX/temp/ཆོས་མངོན་པའི་མཛོད་ཀྱི་བཤད་པ། སྨད་ཆ།.stage2.bypoint.tsv",
-    "0-INBOX/temp/ཆོས་མངོན་པའི་མཛོད་ཀྱི་བཤད་པ། སྨད་ཆ།.stage2.bypoint.md",
-    "0-INBOX/temp/ཆོས་མངོན་པའི་མཛོད་ཀྱི་བཤད་པ། སྨད་ཆ།.stage2.redo.tsv",
-    "0-INBOX/temp/ཆོས་མངོན་པའི་མཛོད་ཀྱི་བཤད་པ། སྨད་ཆ།.stage2.redo.md",
-    "4-SYSTEM/Skills/segment-commentary/SKILL.md",
-    "0-INBOX/temp/ཆོས་མངོན་པའི་མཛོད་ཀྱི་བཤད་པ། སྨད་ཆ།.segreport.tsv",
-    "0-INBOX/temp/ཆོས་མངོན་པའི་མཛོད་ཀྱི་བཤད་པ། སྨད་ཆ།.structural.md"
+    "0-INBOX/TOC/toc-candidates-mngon-rgyan.md",
+    "0-INBOX/TOC/mngon-rgyan/candidates/chunk_001.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_032.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_035.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_037.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_034.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_038.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_036.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_033.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_027.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_026.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_039.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_028.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_028.md.tmp.21268.8c8be643bb82",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_030.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_031.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_029.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_025.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_021.md",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_019.md.tmp.21268.23017449fc3a",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_023.md.tmp.21268.97c61310a7e6",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_010.md.tmp.21268.561985a938dd",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_016.md.tmp.21268.81909678282a",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_013.md.tmp.21268.e6dbf2c4a00d",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_005.md.tmp.21268.7b855954bf96",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_011.md.tmp.21268.c8159491d5a9",
+    "0-INBOX/TOC/mngon-rgyan/candidates/chunk_030.md.tmp.21268.71fd270ce43f",
+    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_007.md.tmp.21268.7675ed6f455f"
   ]
 }
