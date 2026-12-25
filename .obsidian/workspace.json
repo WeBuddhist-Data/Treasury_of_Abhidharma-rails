@@ -8,29 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e38d5e657745ff57",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "0-INBOX/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ།/ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད།-transcluded.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད།-transcluded"
-            }
-          },
-          {
             "id": "9e075e0449adf01e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན། TOC Tree.md",
+                "file": "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,11 +21,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན། TOC Tree"
+              "title": "ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -101,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 205.81882095336914
+    "width": 412.56039810180664
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -219,24 +201,26 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "9e075e0449adf01e",
   "lastOpenFiles": [
-    "0-INBOX/temp/TX-rgyan/LFozvZB3",
-    "0-INBOX/temp/TX-rgyan/units_c5-1.json",
-    "0-INBOX/temp/TX-rgyan/units_c5-1.json.tmp.5064.bdda191234ea",
-    "0-INBOX/temp/TX-rgyan/units_c2-1.json",
-    "0-INBOX/temp/TX-rgyan/units_c7-1.json",
-    "0-INBOX/temp/TX-rgyan/units_c3-1.json",
-    "0-INBOX/temp/TX-rgyan/units_c3-1.json.tmp.5064.bf7b0b4528e5",
-    "0-INBOX/temp/TX-rgyan/5fpqtgm1",
-    "0-INBOX/temp/TX-rgyan/units_c4-1.json",
-    "0-INBOX/temp/TX-rgyan/units_c4-1.json.tmp.5064.bf32af44c527",
-    "0-INBOX/temp/TX-rgyan/units_c8-1.json",
+    "1-SOURCES/Commentaries/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།.md",
+    "0-INBOX/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།/མངོན་པའི་རྒྱན།-transcluded.md",
+    "0-INBOX/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན། TOC Tree.md",
+    "0-INBOX/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།/མངོན་པའི་རྒྱན།-transclusion-notes.md",
+    "0-INBOX/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།/རྩ་བ། མངོན་པའི་རྒྱན་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
+    "0-INBOX/temp/TX-rgyan/build.pl",
+    "0-INBOX/temp/TX-rgyan/adapt.pl",
+    "0-INBOX/temp/TX-rgyan/4LN9izlx",
+    "0-INBOX/temp/TX-rgyan/units_c4-3.json",
+    "0-INBOX/temp/TX-rgyan/units_c4-3.json.tmp.5064.bbce20daf099",
+    "0-INBOX/temp/TX-rgyan/units_c2-2.json",
+    "0-INBOX/temp/TX-rgyan/units_c3-2.json",
+    "0-INBOX/temp/TX-rgyan/units_c6-2.json",
+    "0-INBOX/temp/TX-rgyan/units_c4-2.json",
+    "0-INBOX/temp/TX-rgyan/units_c4-2.json.tmp.5064.e8dadeea514a",
     "0-INBOX/temp/TX-rgyan/BRIEF.md",
     "0-INBOX/temp/TX-rgyan/source-snapshot.md",
     "0-INBOX/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན། TOC notes.md",
-    "1-SOURCES/Commentaries/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།.md",
-    "0-INBOX/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན། TOC Tree.md",
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c1-2-notes.md",
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c4-3-notes.md",
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c2-2-notes.md",
@@ -254,8 +238,6 @@
     "0-INBOX/temp/TOC-kosha-rgyan/BRIEF.md",
     "0-INBOX/temp/TOC-kosha-rgyan/source-snapshot.md",
     "0-INBOX/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།/མཚན་ཉིད་རྗེས་འབྲང་།-transcluded.md",
-    "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།.md",
-    "0-INBOX/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།/མཚན་ཉིད་རྗེས་འབྲང་།-transclusion-notes.md",
-    "0-INBOX/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།/རྩ་བ། མཚན་ཉིད་རྗེས་འབྲང་གི་ཚིགས་བཅད་ཕྱེད།.md"
+    "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།.md"
   ]
 }
