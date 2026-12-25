@@ -101,7 +101,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 324.358097076416
+    "width": 205.81882095336914
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -219,24 +219,27 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "9e075e0449adf01e",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/temp/TX-rgyan/LFozvZB3",
+    "0-INBOX/temp/TX-rgyan/units_c5-1.json",
+    "0-INBOX/temp/TX-rgyan/units_c5-1.json.tmp.5064.bdda191234ea",
+    "0-INBOX/temp/TX-rgyan/units_c2-1.json",
+    "0-INBOX/temp/TX-rgyan/units_c7-1.json",
+    "0-INBOX/temp/TX-rgyan/units_c3-1.json",
+    "0-INBOX/temp/TX-rgyan/units_c3-1.json.tmp.5064.bf7b0b4528e5",
+    "0-INBOX/temp/TX-rgyan/5fpqtgm1",
+    "0-INBOX/temp/TX-rgyan/units_c4-1.json",
+    "0-INBOX/temp/TX-rgyan/units_c4-1.json.tmp.5064.bf32af44c527",
+    "0-INBOX/temp/TX-rgyan/units_c8-1.json",
+    "0-INBOX/temp/TX-rgyan/BRIEF.md",
+    "0-INBOX/temp/TX-rgyan/source-snapshot.md",
     "0-INBOX/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན། TOC notes.md",
     "1-SOURCES/Commentaries/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།.md",
     "0-INBOX/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན། TOC Tree.md",
-    "0-INBOX/temp/TOC-kosha-rgyan/mktree.pl",
-    "0-INBOX/temp/TOC-kosha-rgyan/verify.pl",
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c1-2-notes.md",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/c1-2-notes.md.tmp.5064.cd755bb09e4d",
-    "0-INBOX/temp/TOC-kosha-rgyan/assembled.tsv",
-    "0-INBOX/temp/TOC-kosha-rgyan/assemble.pl",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/_tmp-c1-merged.tsv",
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c4-3-notes.md",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/c4-3-notes.md.tmp.5064.c51ca3067a85",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/c4-3.tsv",
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c2-2-notes.md",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/c2-2-notes.md.tmp.5064.94ae85a31b2f",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/c2-2.tsv",
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c3-2-notes.md",
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c6-2-notes.md",
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c1-1-notes.md",
@@ -253,9 +256,6 @@
     "0-INBOX/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།/མཚན་ཉིད་རྗེས་འབྲང་།-transcluded.md",
     "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།.md",
     "0-INBOX/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།/མཚན་ཉིད་རྗེས་འབྲང་།-transclusion-notes.md",
-    "0-INBOX/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།/རྩ་བ། མཚན་ཉིད་རྗེས་འབྲང་གི་ཚིགས་བཅད་ཕྱེད།.md",
-    "0-INBOX/temp/TX-mtshan/REVIEW.md",
-    "1-SOURCES/Text/ཆོས་མངོན་པ་མཛོད།.md",
-    "conflict-files-obsidian-git.md"
+    "0-INBOX/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།/རྩ་བ། མཚན་ཉིད་རྗེས་འབྲང་གི་ཚིགས་བཅད་ཕྱེད།.md"
   ]
 }
