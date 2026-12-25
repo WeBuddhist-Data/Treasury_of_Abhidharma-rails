@@ -1,0 +1,15 @@
+[
+ {"block":"0-1","line":77,"phrase":"རྒྱ་གར་སྐད་དུ། ཨ་བྷི་དྷརྨ་","toc":"1.1","note":"root title line is not quoted; placed right before the quoted Sanskrit/Tibetan title (0-2) where the commentary starts treating the work's name"},
+ {"block":"0-2","line":77,"phrase":"རྒྱ་གར་སྐད་དུ། ཨ་བྷི་དྷརྨ་","toc":"1.1","note":""},
+ {"block":"0-3","line":92,"phrase":null,"toc":"1.2","note":"quoted 'འཇམ་དཔལ་གཞོན་ནུར་གྱུར་པ་ལ་ཕྱག་འཚལ་ལོ།' follows the lead-in 'གཉིས་པ་འཆད་པར་' with no shad, so embedded at line start"},
+ {"first":"1.1.1","last":"1.1.3","line":94,"phrase":"གང་ཞིག་ཀུན་ལ།","toc":"2.1.1.1","note":"quoted abbreviated 'གང་ཞིག་ཀུན་ལ། ནས། ཕྱག་འཚལ།'"},
+ {"first":"1.1.4","last":"1.1.4","line":171,"phrase":"ཆོས་མངོན་མཛོད་ཀྱི་བསྟན་བཅོས་རབ་བཤད་བྱ།","toc":"2.1.2","note":""},
+ {"first":"1.2.1","last":"1.2.1","line":175,"phrase":null,"toc":"2.1.3.1.1.1","note":""},
+ {"first":"1.2.2","last":"1.2.2","line":223,"phrase":"དེ་ཐོབ་བྱ་ཕྱིར་གང་དང་བསྟན་བཅོས་གང","toc":"2.1.3.1.2.1","note":""},
+ {"first":"1.2.3","last":"1.2.4","line":259,"phrase":"འདིར་དེ་སོགས་","toc":"2.1.3.2.1","note":"quoted abbreviated 'འདིར་དེ་སོགས་རྐང་པ་གཉིས་སྨོས་སོ།'"},
+ {"first":"1.3.1","last":"1.3.4","line":268,"phrase":"ཆོས་རྣམས་རབ་ཏུ་རྣམ་འབྱེད་སོགས་","toc":"2.1.4.1","note":"quoted abbreviated 'ཆོས་རྣམས་རབ་ཏུ་རྣམ་འབྱེད་སོགས་ཚིགས་བཅད་གཅིག'"},
+ {"first":"1.4.1","last":"1.4.1","line":349,"phrase":null,"toc":"2.2.1.1.1","note":"only the first line is quoted here; lines 2-4 are quoted at 413-415 (earlier 'འདི་ཉིད་ལས།' proof-citations at 355/385-388 are not embedded)"},
+ {"first":"1.4.2","last":"1.4.4","line":413,"phrase":null,"toc":"2.2.1.2.1","note":""},
+ {"first":"1.5.1","last":"1.5.2","line":421,"phrase":null,"toc":"2.2.1.2.2.1","note":""},
+ {"first":"1.5.3","last":"1.6.4","line":432,"phrase":null,"toc":"2.2.1.2.2.2","note":"1.5.3 is not quoted (glossed at 424) so placed before 1.5.4; line 432 quotes 'དེ་ལ་ནམ་མཁའ་མི་སྒྲིབ་པའོ། །ནས། (433) འགོག་གཞན་སོ་སོར་བརྟགས་མིན་པས། (434) ཞེས་བྱུང' = whole range 1.5.4-1.6.4, so 1.6 is placed here too (its quote ends in chunk 2, line 434). 1.6.1-2 also appear as a proof-citation at 313-314 (not embedded)"}
+]

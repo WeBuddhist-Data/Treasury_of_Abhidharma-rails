@@ -1,0 +1,22 @@
+[
+{"block":"0-1","line":1,"phrase":null},
+{"block":"0-2","line":1,"phrase":"རྒྱ་གར་སྐད་དུ། ཨ་བྷི"},
+{"block":"0-3","line":1,"phrase":"འཕགས་པ་འཇམ་དཔལ་གཞོན་ནུར་གྱུར་པ་ལ་ཕྱག་འཚལ་ལོ"},
+{"first":"1.1.1","last":"1.1.4","line":13,"phrase":null,"toc":"1.2","note":"Whole stanza placed where the commentary starts explaining the purpose of composing; lemma glosses of 1.1.1-3 follow at lines 31-33."},
+{"first":"1.4.1","last":"1.4.4","line":17,"phrase":null,"toc":"1.3.1","ooo":true,"note":"Only 1.4.1 is quoted (as the way the dharmas are divided), inside the discussion of chapter order; placed early (out of order) for that reason."},
+{"first":"1.2.1","last":"1.2.4","line":43,"phrase":null,"toc":"1.6.1","note":"Passage defines abhidharma as undefiled prajna with its followers; line 15 and 17 also touch the title and 'mdzod'."},
+{"first":"1.3.1","last":"1.3.4","line":56,"phrase":null,"toc":"1.7.1","note":"Untreated; placed before the next treated stanza (1.5)."},
+{"first":"1.5.1","last":"1.5.4","line":56,"phrase":null,"toc":"1.7.1"},
+{"first":"1.6.1","last":"1.9.4","line":62,"phrase":null,"toc":"1.8.1","note":"Untreated stanzas 1.6-1.9 (1.6 only touched in line 60); placed before the sound passage."},
+{"first":"1.10.1","last":"1.10.4","line":62,"phrase":null,"toc":"1.8.1","note":"Sound / tangibles passage assigned to 1.10 by content, not by an explicit lemma."},
+{"first":"1.11.1","last":"1.11.4","line":68,"phrase":null,"toc":"1.8.3"},
+{"first":"1.12.1","last":"1.25.4","line":74,"phrase":"གཞན་དག་ན་རེ། ཕུང་པོ་ལ་སོགས་","toc":"1.9.2","note":"Stanzas 1.12-1.25 untreated (lines 70-72 read as continuing the avijnapti discussion of 1.11)."},
+{"first":"1.26.1","last":"1.26.4","line":74,"phrase":"གཞན་དག་ན་རེ། ཕུང་པོ་ལ་སོགས་","toc":"1.9.2"},
+{"first":"1.27.1","last":"1.28.4","line":74,"phrase":"ལོའི་སྒྲ་ནི་","toc":"1.9.3","note":"1.27 untreated; 1.28 matched by the gloss on the particle lo (hole / space)."},
+{"first":"1.29.1","last":"1.29.4","line":76,"phrase":"འོ་ན་ཁམས་བརྒྱད་པོ་","toc":"1.10.1","note":"Matched through sanidarsana (bstan yod)."},
+{"first":"1.30.1","last":"1.43.4","line":76,"phrase":"དྲི་ལ་སོགས་པ་དེ་དག་ནི་གང་དག","toc":"1.10.2","note":"Untreated stanzas 1.30-1.43."},
+{"first":"1.44.1","last":"1.44.4","line":76,"phrase":"དྲི་ལ་སོགས་པ་དེ་དག་ནི་གང་དག","toc":"1.10.2","note":"Lines 76-82 (contact with the object, ear, equal measure) all gloss 1.44; kept as one unit."},
+{"first":"1.45.1","last":"1.47.4","line":84,"phrase":null,"toc":"1.10.5","note":"1.45 untreated; passage quotes 1.47.1 and the simile of 1.46.4, and line 87 continues it."},
+{"first":"1.48.1","last":"1.49.2","line":87,"phrase":"གནས་དང་པོའི་འགྲེལ་བཤད་དོ","toc":"1.10.6","note":"Untreated; placed at the chapter end."},
+{"block":"1-a","line":87,"phrase":"གནས་དང་པོའི་འགྲེལ་བཤད་དོ"}
+]

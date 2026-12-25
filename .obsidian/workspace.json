@@ -4,20 +4,45 @@
     "type": "split",
     "children": [
       {
-        "id": "17761817b5144602",
+        "id": "c78a30659b25090c",
         "type": "tabs",
         "children": [
           {
-            "id": "f492607d199a4766",
+            "id": "e38d5e657745ff57",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "0-INBOX/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ།/ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད།-transcluded.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད།-transcluded"
+            }
+          },
+          {
+            "id": "9e075e0449adf01e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -76,7 +101,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 513.1221961975098
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -178,7 +203,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 233.30908203125
+    "width": 233.30908203125,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -193,43 +219,43 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "f355e3a0f137cf40",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/temp/TX-mtshan/units_g1.json.tmp.5064.6ae0df148c28",
+    "0-INBOX/temp/TX-mtshan/REVIEW.md",
+    "0-INBOX/temp/TX-mtshan/units-first/units_g4.json",
+    "0-INBOX/temp/TX-mtshan/units-first/units_g3.json",
+    "0-INBOX/temp/TX-mtshan/units-first/units_g2.json",
+    "0-INBOX/temp/TX-mtshan/units-first/units_g1.json",
+    "0-INBOX/temp/TX-mtshan/units-first",
+    "1-SOURCES/Text/ཆོས་མངོན་པ་མཛོད།.md",
     "conflict-files-obsidian-git.md",
-    "0-INBOX/TOC/toc-tree-mngon-rgyan.before-shad.md",
-    "0-INBOX/TOC/toc-tree-qc-source-mngon-rgyan.md",
-    "0-INBOX/TOC/toc-tree-qc-mngon-rgyan.md",
-    "0-INBOX/TOC/toc-tree-mngon-rgyan.md",
-    "1-SOURCES/Commentaries/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།.md",
-    "0-INBOX/TOC/toc-enumerations-mngon-rgyan.md",
-    "0-INBOX/ཆོས་མངོན་པའི་མཛོད་ཀྱི་བཤད་པ། སྨད་ཆ།.stage2.md",
-    "0-INBOX/TOC/toc-candidates-mngon-rgyan.md",
-    "0-INBOX/TOC/mngon-rgyan/candidates/chunk_001.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_032.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_035.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_037.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_034.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_038.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_036.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_033.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_027.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_026.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_039.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_028.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_028.md.tmp.21268.8c8be643bb82",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_030.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_031.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_029.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_025.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_021.md",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_019.md.tmp.21268.23017449fc3a",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_023.md.tmp.21268.97c61310a7e6",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_010.md.tmp.21268.561985a938dd",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_016.md.tmp.21268.81909678282a",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_013.md.tmp.21268.e6dbf2c4a00d",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_005.md.tmp.21268.7b855954bf96",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_011.md.tmp.21268.c8159491d5a9",
-    "0-INBOX/TOC/mngon-rgyan/candidates/chunk_030.md.tmp.21268.71fd270ce43f",
-    "0-INBOX/TOC/mngon-rgyan/enumerations/chunk_007.md.tmp.21268.7675ed6f455f"
+    "0-INBOX/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ།/ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད།-transcluded.md",
+    "1-SOURCES/Commentaries/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ།.md",
+    "0-INBOX/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ།/རྩ་བ། ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་ཀྱི་ཚིགས་བཅད་ཕྱེད།.md",
+    "0-INBOX/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ།/ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད།-transclusion-notes.md",
+    "0-INBOX/temp/TX-tsn/out/ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད།-transclusion-notes.md",
+    "0-INBOX/temp/TX-tsn/out/ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད།-transcluded.md",
+    "0-INBOX/temp/TX-tsn/out/རྩ་བ། ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་ཀྱི་ཚིགས་བཅད་ཕྱེད།.md",
+    "0-INBOX/temp/TX-tsn/out",
+    "0-INBOX/temp/TX-tsn/units_c3-4.json",
+    "0-INBOX/temp/TX-tsn/units_c3-4.json.tmp.21952.7e158381bb83",
+    "0-INBOX/temp/TX-tsn/units_c4-4.json",
+    "0-INBOX/temp/TX-tsn/units_c4-3.json",
+    "0-INBOX/temp/TX-tsn/toc-tree-new-numbers.md",
+    "0-INBOX/temp/TX-tsn/toc-tree-OLD-numbers.md",
+    "0-INBOX/temp/TX-tsn/BRIEF.md",
+    "0-INBOX/temp/TX-tsn/source-snapshot.md",
+    "0-INBOX/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ།/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ། TOC Tree.md",
+    "0-INBOX/ཆོས་མངོན་པ་མཛོད་ཀྱི་དཀའ་གནས་ལེགས་པར་བཤད་པ་ནོར་བུའི་བང་མཛོད།/ཆོས་མངོན་པ་མཛོད་ཀྱི་དཀའ་གནས། TOC Tree.md",
+    "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་དཀའ་གནས་ལེགས་པར་བཤད་པ་ནོར་བུའི་བང་མཛོད།.md",
+    "0-INBOX/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ།/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ། TOC notes.md",
+    "0-INBOX/temp/TOC-kosha-tsn/parts/c4-4-notes.md",
+    "0-INBOX/temp/TOC-kosha-tsn/parts/c1-3-notes.md",
+    "0-INBOX/temp/TOC-kosha-tsn/parts/c4-3-notes.md",
+    "0-INBOX/temp/TOC-kosha-tsn/parts/c3-4-notes.md",
+    "0-INBOX/temp/TOC-kosha-tsn/parts/c6-2-notes.md",
+    "0-INBOX/temp/TOC-kosha-tsn/parts/c4-2-notes.md",
+    "0-INBOX/temp/TOC-kosha-tsn/parts/c1-2-notes.md"
   ]
 }

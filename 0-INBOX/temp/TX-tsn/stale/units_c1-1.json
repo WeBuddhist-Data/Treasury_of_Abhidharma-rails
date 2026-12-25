@@ -1,0 +1,15 @@
+[
+  {"block":"0-1","line":77,"phrase":"རྒྱ་གར་སྐད་དུ། ཨ་བྷི་དྷརྨ་","toc":"1.1","note":"root title line is not quoted verbatim; placed with the title passage (line 77) right before 0-2"},
+  {"block":"0-2","line":77,"phrase":"རྒྱ་གར་སྐད་དུ། ཨ་བྷི་དྷརྨ་","toc":"1.1","note":"Sanskrit/Tibetan title quoted after 'དང་པོ་ནི།'"},
+  {"block":"0-3","line":92,"phrase":null,"toc":"1.2","note":"homage quoted at 'གཉིས་པ་འཆད་པར་འཇམ་དཔལ་གཞོན་ནུར་...'; no shad before the quote, so line start"},
+  {"first":"1.1.1","last":"1.1.3","line":94,"phrase":"གང་ཞིག་ཀུན་ལ། ནས།","toc":"2.1.1.1","note":"quoted abbreviated 'གང་ཞིག་ཀུན་ལ། ནས། ཕྱག་འཚལ།'"},
+  {"first":"1.1.4","last":"1.1.4","line":177,"phrase":null,"toc":"2.1.2","note":""},
+  {"first":"1.2.1","last":"1.2.1","line":183,"phrase":null,"toc":"2.1.3.1.1.1","note":""},
+  {"first":"1.2.2","last":"1.2.2","line":241,"phrase":null,"toc":"2.1.3.1.2.1","note":""},
+  {"first":"1.2.3","last":"1.2.4","line":281,"phrase":"འདིར་དེ་སོགས་","toc":"2.1.3.2.1","note":"quoted only as 'འདིར་དེ་སོགས་རྐང་པ་གཉིས་'"},
+  {"first":"1.3.1","last":"1.3.4","line":290,"phrase":"ཆོས་རྣམས་རབ་ཏུ་རྣམ་འབྱེད་སོགས་","toc":"2.1.4.1","note":"whole stanza before 'ཆོས་རྣམས་རབ་ཏུ་རྣམ་འབྱེད་སོགས་ཚིགས་བཅད་གཅིག་བྱུང་'"},
+  {"first":"1.4.1","last":"1.4.1","line":369,"phrase":null,"toc":"2.2.1.1","note":""},
+  {"first":"1.4.2","last":"1.4.4","line":441,"phrase":null,"toc":"2.2.1.2.1","note":"1.4.2 (l.377) and 1.4.3-4 (l.409-410) are quoted earlier only as proof-texts inside the debate (2.2.1.1.2); main quotation of the three lines is here"},
+  {"first":"1.5.1","last":"1.5.2","line":449,"phrase":null,"toc":"2.2.1.2.2.1","note":""},
+  {"first":"1.5.3","last":"1.5.4","line":460,"phrase":null,"toc":"2.2.1.2.2.2","note":"1.5.3 is never quoted (only glossed at l.452), so placed with 1.5.4 which is quoted as the whole of line 460"}
+]

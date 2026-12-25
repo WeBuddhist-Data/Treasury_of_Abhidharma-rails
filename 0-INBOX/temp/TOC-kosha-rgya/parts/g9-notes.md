@@ -1,0 +1,7 @@
+# g9 notes (lines 4260-4410)
+- Group starts mid-enumeration. Ids are the TRUE positions in the author's closing-material outline (announced line 4250: 1 bstan pa gnas pa'i tshad; 2 འཇུག་དོན; 3 བཤད་པ་མཐར་ཕྱིན་པའི་ཚུལ). Parts 1 and 2 (with 2.1 བསྟན་བཅོས་བརྩམས་པའི་ཚུལ, announced line 4258) lie before my range, so ids 2.2, 2.3 have gaps relative to this file; the assembler must attach them under g8's nodes 2 / 2.1.
+- Node 3 (line 4300) announces two parts, both on line 4300: 3.1 རྫོགས་ཚིག (author's colophon sentence "རྫོགས་སོ") and 3.2 འགྱུར་བྱང་ (translators, Jinamitra / dPal brtsegs). Both are only one sentence each, so pointers are equal.
+- Nodes 4, 5, 6 are type E (not announced): 4 concluding verses 4302-4385 (request for care, lineage praise, study history, apology 4379, invitation 4381); 5 dedication verses 4386-4404; 6 author's colophon 4406-4410 (Mi pham/ Karma-related colophon, scribe Ananda Raja). Split points are editorial; the exact start of the dedication (4386, "འདིར་འབད་དགེ་བའི་པད་དཀར") is my judgement. These are outside the author's 3-part count, so numbered 4-6 after 3; reassign if the assembler prefers them under 3.
+- 4302 "ད་ནི་རྩོམ་པ་མཐར་ཕྱིན་པའི་རྒྱུ་མཚན་..." introduces the verses, but is not an announced division.
+- 2.3.1 starts at 4264 (same line as parent 2.3); 2.3.2 at 4282 ("གཉིས་པ་ནི། ཐར་པ་འདོད་པ་..." ).
+- Lines 2352-2381 and 3480-3499 (dedication verses after ch. 4 and 6): noted only, not included as nodes.

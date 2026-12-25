@@ -1,0 +1,804 @@
+[
+   {
+      "first" : "4.1.1",
+      "last" : "4.1.1",
+      "line" : 1245,
+      "note" : "",
+      "phrase" : "ལས་ལས་འཇིག་རྟེན་སྣ་ཚོགས་སྐྱེས།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.1.2",
+      "last" : "4.1.4",
+      "line" : 1247,
+      "note" : "",
+      "phrase" : "དེ་ནི་སེམས་པ་དང་དེས་བྱས།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.2.1",
+      "last" : "4.3.4",
+      "line" : 1284,
+      "note" : "4.2.1-4.3.4 treated together under the half-line quote",
+      "phrase" : "ལུས་རྣམ་རིག་བྱེད། །ཅེས་སོགས་ཀྱིས་འཆད།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.4.1",
+      "last" : "4.4.2",
+      "line" : 1286,
+      "note" : "",
+      "phrase" : "རྣམ་གསུམ་དྲི་མེད་གཟུགས་གསུངས་དང༌",
+      "toc" : ""
+   },
+   {
+      "first" : "4.4.3",
+      "last" : "4.8.1",
+      "line" : 1306,
+      "note" : "not quoted; placed by position before the next quotation (4.8.2-4.8.3)",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "key" : "4.8.2",
+      "line" : 1306,
+      "note" : "",
+      "phrase" : null,
+      "text" : "གང་ཕྱིར་ཀུན་སློང་མེད་",
+      "toc" : ""
+   },
+   {
+      "key" : "4.8.2",
+      "line" : 1306,
+      "note" : "",
+      "phrase" : "ཐར་པ། དམ་པའི་དོན་དུ་དགེ་རྩ་བ།",
+      "text" : "ཐར་པ། །",
+      "toc" : ""
+   },
+   {
+      "first" : "4.8.3",
+      "last" : "4.9.4",
+      "line" : 1306,
+      "note" : "whole treatment of dge/mi dge/lung ma bstan types",
+      "phrase" : "ཐར་པ། དམ་པའི་དོན་དུ་དགེ་རྩ་བ།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.10.1",
+      "last" : "4.12.4",
+      "line" : 1312,
+      "note" : "not quoted; placed before 4.13",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.13.1",
+      "last" : "4.13.2",
+      "line" : 1312,
+      "note" : "",
+      "phrase" : "རྣམ་རིག་མིན་རྣམས་གསུམ་ཞེས་བྱ།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.13.3",
+      "last" : "4.13.4",
+      "line" : 1314,
+      "note" : "",
+      "phrase" : "སྡོམ་པ་སོ་སོར་ཐར་ཅེས་བྱ།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.122.1",
+      "last" : "4.122.2",
+      "line" : 1314,
+      "note" : "first occurrence of these words (re-quoted at 1662/1664 and not embedded again)",
+      "ooo" : true,
+      "phrase" : "འཆལ་བའི་ཚུལ་ཁྲིམས་མི་དགེའི་གཟུགས།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.14.1",
+      "last" : "4.14.1",
+      "line" : 1321,
+      "note" : "paraphrased, not quoted",
+      "phrase" : "དབྱེ་ན་སོ་ཐར་རིགས་བརྒྱད།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.14.2",
+      "last" : "4.14.3",
+      "line" : 1321,
+      "note" : "",
+      "phrase" : "རྫས་སུ་རྣམ་པ་བཞི་ཡིན་ནོ།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.16.1",
+      "last" : "4.16.2",
+      "line" : 1321,
+      "note" : "commentary quotes 4.16 before 4.15",
+      "ooo" : true,
+      "phrase" : "ཚུལ་ཁྲིམས་དང་ནི་ལེགས་སྤྱད་དང",
+      "toc" : ""
+   },
+   {
+      "first" : "4.16.3",
+      "last" : "4.16.4",
+      "line" : 1325,
+      "note" : "",
+      "ooo" : true,
+      "phrase" : "དང་པོའི་རྣམ་རིག་རྣམ་རིག་མིན།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.44.1",
+      "last" : "4.44.4",
+      "line" : 1327,
+      "note" : "4.44.2b-4.44.4 quoted here inside an argument; whole stanza embedded here",
+      "ooo" : true,
+      "phrase" : "ཟག་མེད་ནི། བསམ་གཏན་ཁྱད་པར",
+      "toc" : ""
+   },
+   {
+      "first" : "4.15.1",
+      "last" : "4.15.4",
+      "line" : 1329,
+      "note" : "whole stanza embedded at first half-line quote; fully re-quoted at 1344-1347",
+      "ooo" : true,
+      "phrase" : "སྤང་བྱ་ལྔ་བརྒྱད་བཅུ་དང་ནི། །ཞེས་སོགས",
+      "toc" : ""
+   },
+   {
+      "first" : "4.14.4",
+      "last" : "4.14.4",
+      "line" : 1369,
+      "note" : "",
+      "phrase" : "ཐ་དད་དེ་དག་འགལ་བ་མེད།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.17.1",
+      "last" : "4.17.3",
+      "line" : 1371,
+      "note" : "",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.17.4",
+      "last" : "4.17.4",
+      "line" : 1371,
+      "note" : "",
+      "phrase" : "ཐ་མ་གཉིས་ནི་སེམས་རྗེས་འབྲང",
+      "toc" : ""
+   },
+   {
+      "first" : "4.18.1",
+      "last" : "4.18.4",
+      "line" : 1371,
+      "note" : "",
+      "phrase" : "ཤེས་བཞིན་དང་ནི་དྲན་དག་གཉིས།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.19.1",
+      "last" : "4.25.4",
+      "line" : 1373,
+      "note" : "4.19-4.25 only 4.19.1 quoted; whole ldan tshul section",
+      "phrase" : "སོ་སོར་ཐར་གནས་ཇི་སྲིད་དུ།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.26.1",
+      "last" : "4.26.2",
+      "line" : 1375,
+      "note" : "",
+      "phrase" : "བསམ་གཏན་ལས་སྐྱེས་བསམ་གཏན་གྱི།",
+      "toc" : ""
+   },
+   {
+      "key" : "4.26.3",
+      "line" : 1375,
+      "note" : "",
+      "phrase" : "བསམ་གཏན་ལས་སྐྱེས་བསམ་གཏན་གྱི།",
+      "text" : "འཕགས་དེས་",
+      "toc" : ""
+   },
+   {
+      "key" : "4.26.3",
+      "line" : 1377,
+      "note" : "",
+      "phrase" : "སོ་སོར་ཐར་ཞེས་པ། ཞེས་སོགས",
+      "text" : "སོ་སོར་ཐར་ཞེས་པ། །",
+      "toc" : ""
+   },
+   {
+      "first" : "4.26.4",
+      "last" : "4.26.4",
+      "line" : 1377,
+      "note" : "",
+      "phrase" : "སོ་སོར་ཐར་ཞེས་པ། ཞེས་སོགས",
+      "toc" : ""
+   },
+   {
+      "first" : "4.27.1",
+      "last" : "4.27.4",
+      "line" : 1379,
+      "note" : "paraphrased answer, not quoted",
+      "phrase" : "བསྙེན་གནས་མ་གཏོགས་པ་བདུན་ཇི་སྲིད་འཚོའི",
+      "toc" : ""
+   },
+   {
+      "first" : "4.28.1",
+      "last" : "4.28.4",
+      "line" : 1385,
+      "note" : "",
+      "phrase" : "དམའ་བར་འདུག་ཅེས་སོགས",
+      "toc" : ""
+   },
+   {
+      "first" : "4.29.1",
+      "last" : "4.29.4",
+      "line" : 1389,
+      "note" : "",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.30.1",
+      "last" : "4.30.2",
+      "line" : 1408,
+      "note" : "",
+      "phrase" : "གཞན་ལའང་བསྙེན་གནས་ཡོད་མོད་ཀྱི། །སྐྱབས་སུ",
+      "toc" : ""
+   },
+   {
+      "first" : "4.30.3",
+      "last" : "4.31.4",
+      "line" : 1410,
+      "note" : "not quoted; placed before 4.32",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.32.1",
+      "last" : "4.32.4",
+      "line" : 1410,
+      "note" : "whole stanza at first half-line quote; re-quoted at 1414-1417",
+      "phrase" : "གང་ཞིག་གསུམ་ལ་སྐྱབས་འགྲོ་སྟེ། །ཞེས་སོགས",
+      "toc" : ""
+   },
+   {
+      "first" : "4.33.1",
+      "last" : "4.34.4",
+      "line" : 1450,
+      "note" : "not quoted; placed at the passage on bslab bya",
+      "phrase" : "སོ་སོའི་བསླབ་བྱ་དང་ཐུན་མོང་གི",
+      "toc" : ""
+   },
+   {
+      "first" : "4.35.1",
+      "last" : "4.35.2",
+      "line" : 1450,
+      "note" : "",
+      "phrase" : "འདོད་གཏོགས་ཐམས་ཅད་གཉིས་ཀ་དང༌",
+      "toc" : ""
+   },
+   {
+      "first" : "4.35.3",
+      "last" : "4.35.4",
+      "line" : 1450,
+      "note" : "",
+      "phrase" : "བསམ་གཏན་ཟག་མེད་སྡོམ་པ་ནི། །ཞེས་སོགས",
+      "toc" : ""
+   },
+   {
+      "first" : "4.36.1",
+      "last" : "4.37.2",
+      "line" : 1452,
+      "note" : "",
+      "phrase" : "སྡོམ་པ་མིན་པ་ཐམས་ཅད་དང༌",
+      "toc" : ""
+   },
+   {
+      "first" : "4.37.3",
+      "last" : "4.37.4",
+      "line" : 1452,
+      "note" : "",
+      "phrase" : "ལྷག་མའི་རྣམ་རིག་མིན་ཞིང་དང༌",
+      "toc" : ""
+   },
+   {
+      "first" : "4.38.1",
+      "last" : "4.38.4",
+      "line" : 1452,
+      "note" : "",
+      "phrase" : "བསླབ་པ་ཕུལ་དང་ཤི་འཕོས་དང༌",
+      "toc" : ""
+   },
+   {
+      "first" : "4.39.1",
+      "last" : "4.42.4",
+      "line" : 1452,
+      "note" : "not quoted; placed before 4.43",
+      "phrase" : "བཞི་པ་ལྡན་པའི་གང་ཟག་སྟོན་པ་ནི།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.43.1",
+      "last" : "4.43.4",
+      "line" : 1452,
+      "note" : "",
+      "phrase" : "ཟ་མ་མ་ནིང་སྒྲ་མི་སྙན། །ཞེས་སོགས",
+      "toc" : ""
+   },
+   {
+      "first" : "4.45.1",
+      "last" : "4.45.2",
+      "line" : 1468,
+      "note" : "",
+      "phrase" : "ལས་བདེ་མི་བདེ་དང་གཞན་ནི།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.45.3",
+      "last" : "4.45.3",
+      "line" : 1470,
+      "note" : "",
+      "phrase" : "བསོད་ནམས་བསོད་ནམས་མིན་མི་གཡོ།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.46.1",
+      "last" : "4.46.4",
+      "line" : 1470,
+      "note" : "4.45.4 is quoted after 4.46.1",
+      "ooo" : true,
+      "phrase" : "བསོད་ནམས་འདོད་ཁམས་དགེ་བའི་ལས།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.45.4",
+      "last" : "4.45.4",
+      "line" : 1470,
+      "note" : "",
+      "phrase" : "བདེ་བ་མྱོང་འགྱུར་ལས་སོགས་གསུམ།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.47.1",
+      "last" : "4.47.4",
+      "line" : 1472,
+      "note" : "",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.48.1",
+      "last" : "4.53.4",
+      "line" : 1474,
+      "note" : "not quoted; placed before 4.54",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.54.1",
+      "last" : "4.54.4",
+      "line" : 1474,
+      "note" : "",
+      "phrase" : "ཉོན་མོངས་རབ་དང་དྲག་པོ་དང༌",
+      "toc" : ""
+   },
+   {
+      "first" : "4.55.1",
+      "last" : "4.55.4",
+      "line" : 1476,
+      "note" : "not quoted",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.56.1",
+      "last" : "4.56.4",
+      "line" : 1476,
+      "note" : "",
+      "phrase" : "གང་དག་འགོག་བྱམས་ཉོན་མོངས་མེད།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.57.1",
+      "last" : "4.57.4",
+      "line" : 1478,
+      "note" : "not quoted",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.58.1",
+      "last" : "4.58.4",
+      "line" : 1478,
+      "note" : "",
+      "phrase" : "གཡེང་བའི་སེམས་ལ།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.59.1",
+      "last" : "4.59.2",
+      "line" : 1480,
+      "note" : "",
+      "phrase" : "ཡོན་སྐྱོན་སྙིགས་མར་གསུངས་པ་ནི།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.59.3",
+      "last" : "4.59.4",
+      "line" : 1482,
+      "note" : "",
+      "phrase" : "དཀར་ནག་ལ་སོགས་བྱེ་བྲག་གིས།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.60.1",
+      "last" : "4.60.4",
+      "line" : 1482,
+      "note" : "paraphrased, not quoted",
+      "phrase" : "མི་དགེ་བའི་ལས་རྣམ་གནག་ལ་",
+      "toc" : ""
+   },
+   {
+      "first" : "4.61.1",
+      "last" : "4.63.4",
+      "line" : 1486,
+      "note" : "not quoted; placed before 4.64",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.64.1",
+      "last" : "4.64.4",
+      "line" : 1486,
+      "note" : "",
+      "phrase" : "མི་སློབ་ལུས་ངག་ལས་ཡིད་ཉིད།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.65.1",
+      "last" : "4.66.4",
+      "line" : 1488,
+      "note" : "4.65.1-4.66.1 not quoted",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.67.1",
+      "last" : "4.78.3",
+      "line" : 1488,
+      "note" : "4.67-4.72 not quoted; 4.73-4.78 definitions paraphrased",
+      "phrase" : "སྲོག་གཅོད་པ་ནི་བསམས་བཞིན་དུ། །ཞེས་སོགས",
+      "toc" : ""
+   },
+   {
+      "first" : "4.78.4",
+      "last" : "4.78.4",
+      "line" : 1490,
+      "note" : "",
+      "phrase" : "གསུམ་མམ་བདུན་ནི་ལས་ཀྱང་ཡིན།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.79.1",
+      "last" : "4.86.4",
+      "line" : 1490,
+      "note" : "not quoted; placed before the passage on fruits of the paths",
+      "phrase" : "འོ་ན་ལས་ལམ་རྣམས་ཀྱི་འབྲས་བུ་དུ་རེ་འབྱིན་ཅེ་ན།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.87.1",
+      "last" : "4.87.4",
+      "line" : 1507,
+      "note" : "",
+      "phrase" : "དྲི་བཅས་སྤོང་བའི་ལས་དག་གིས།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.88.1",
+      "last" : "4.94.4",
+      "line" : 1507,
+      "note" : "not quoted",
+      "phrase" : "བཞི་པ་ལས་ལ་ངོ་བོའི་སྒོ་ནས་དབྱེ་བ་སྟོན་པ་ནི།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.95.1",
+      "last" : "4.95.2",
+      "line" : 1507,
+      "note" : "",
+      "phrase" : "གཅིག་གིས་སྐྱེ་བ་གཅིག་འཕེན་ཏོ།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.95.3",
+      "last" : "4.95.4",
+      "line" : 1509,
+      "note" : "not quoted",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.96.1",
+      "last" : "4.96.4",
+      "line" : 1509,
+      "note" : "",
+      "phrase" : "མཚམས་མེད་པ་ཡི་ལས་རྣམས་དང༌",
+      "toc" : ""
+   },
+   {
+      "first" : "4.106.1",
+      "last" : "4.107.2",
+      "line" : 1515,
+      "note" : "quoted as lines here",
+      "ooo" : true,
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.99.3",
+      "last" : "4.99.4",
+      "line" : 1530,
+      "note" : "4.99.4 not quoted",
+      "ooo" : true,
+      "phrase" : "བསྐལ་པར་མནར་མེད་པར་སྨིན་འགྱུར",
+      "toc" : ""
+   },
+   {
+      "first" : "4.103.1",
+      "last" : "4.103.2",
+      "line" : 1534,
+      "note" : "",
+      "ooo" : true,
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.103.3",
+      "last" : "4.103.3",
+      "line" : 1539,
+      "note" : "",
+      "ooo" : true,
+      "phrase" : "མཚན་ནི་གཞན་དུ་གྱུར་ཀྱང་འགྱུར།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.103.4",
+      "last" : "4.103.4",
+      "line" : 1546,
+      "note" : "",
+      "ooo" : true,
+      "phrase" : "གང་གི་ཟླ་མཚན་ལས་བྱུང་མ།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.104.1",
+      "last" : "4.105.4",
+      "line" : 1555,
+      "note" : "not quoted; placed by position before the dge 'dun dbyen passage (doubtful)",
+      "ooo" : true,
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.98.1",
+      "last" : "4.98.3",
+      "line" : 1557,
+      "note" : "",
+      "ooo" : true,
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.98.4",
+      "last" : "4.98.4",
+      "line" : 1561,
+      "note" : "",
+      "ooo" : true,
+      "phrase" : "དེ་དང་དགེ་འདུན་ཡང་དག་ལྡན།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.99.1",
+      "last" : "4.99.2",
+      "line" : 1561,
+      "note" : "",
+      "ooo" : true,
+      "phrase" : "དེ་ཡི་ཁ་ན་མ་མཐོ་རྫུན།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.100.1",
+      "last" : "4.100.4",
+      "line" : 1567,
+      "note" : "",
+      "ooo" : true,
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.101.1",
+      "last" : "4.101.2",
+      "line" : 1572,
+      "note" : "",
+      "ooo" : true,
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.102.1",
+      "last" : "4.102.4",
+      "line" : 1577,
+      "note" : "",
+      "ooo" : true,
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.101.3",
+      "last" : "4.101.4",
+      "line" : 1584,
+      "note" : "",
+      "ooo" : true,
+      "phrase" : "ལས་ཀྱི་དབྱེན་ནི་གླིང་གསུམ་ན།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.97.1",
+      "last" : "4.97.4",
+      "line" : 1586,
+      "note" : "",
+      "phrase" : "མཚམས་མེད་གླིང་གསུམ་དག་ན་ཡོད། ཅེས་དང",
+      "toc" : ""
+   },
+   {
+      "first" : "4.107.3",
+      "last" : "4.112.4",
+      "line" : 1590,
+      "note" : "4.107.3-4.112.2 not quoted",
+      "phrase" : "གསུམ་པ་བསོད་ནམས་བྱ་བ་དང༌",
+      "toc" : ""
+   },
+   {
+      "first" : "4.113.1",
+      "last" : "4.113.3",
+      "line" : 1592,
+      "note" : "",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.113.4",
+      "last" : "4.113.4",
+      "line" : 1610,
+      "note" : "",
+      "phrase" : "དེ་འབྲས་ལོངས་སྤྱོད་ཆེན་པོ་ཅན།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.114.1",
+      "last" : "4.114.2",
+      "line" : 1612,
+      "note" : "",
+      "phrase" : "བདག་གཞན་དོན་ཕྱིར་གཉིས་དོན་ཕྱིར།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.114.3",
+      "last" : "4.115.4",
+      "line" : 1624,
+      "note" : "",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.116.1",
+      "last" : "4.116.4",
+      "line" : 1636,
+      "note" : "",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.117.1",
+      "last" : "4.117.2",
+      "line" : 1644,
+      "note" : "",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.117.3",
+      "last" : "4.117.4",
+      "line" : 1646,
+      "note" : "paraphrased in this passage",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.118.1",
+      "last" : "4.118.4",
+      "line" : 1655,
+      "note" : "",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.119.1",
+      "last" : "4.121.4",
+      "line" : 1662,
+      "note" : "not quoted",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.122.3",
+      "last" : "4.123.2",
+      "line" : 1668,
+      "note" : "",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.123.3",
+      "last" : "4.123.4",
+      "line" : 1673,
+      "note" : "",
+      "phrase" : "མཉམ་པར་བཞག་པའི་དགེ་བ་ནི།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.124.1",
+      "last" : "4.124.2",
+      "line" : 1675,
+      "note" : "",
+      "phrase" : "མཐོ་རིས་དོན་དུ་ཚུལ་ཁྲིམས་དང༌",
+      "toc" : ""
+   },
+   {
+      "first" : "4.124.3",
+      "last" : "4.124.4",
+      "line" : 1677,
+      "note" : "not quoted",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "first" : "4.125.1",
+      "last" : "4.125.2",
+      "line" : 1677,
+      "note" : "",
+      "phrase" : "ཆོས་སྦྱིན་ཉོན་མོངས་ཅན་མིན་པས།",
+      "toc" : ""
+   },
+   {
+      "first" : "4.125.3",
+      "last" : "4.125.4",
+      "line" : 1679,
+      "note" : "",
+      "phrase" : "བསོད་ནམས་མྱ་ངན་འདས་པ་དང༌",
+      "toc" : ""
+   },
+   {
+      "first" : "4.126.1",
+      "last" : "4.127.4",
+      "line" : 1679,
+      "note" : "4.126 not quoted",
+      "phrase" : "སྒྲིབ་ངན་ཁ་ན་མ་ཐོ་བཅས།",
+      "toc" : ""
+   },
+   {
+      "block" : "4-a",
+      "line" : 1679,
+      "note" : "commentary has no standard colophon; embedded before its closing sentence",
+      "phrase" : "གནས་བཞི་པ་ལས་བསྟན་པའི་གནས་ཕྱིན་ཅི་མ་ལོག་པར་བསྟན་ཏོ།",
+      "toc" : ""
+   }
+]

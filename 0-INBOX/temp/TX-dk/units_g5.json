@@ -1,0 +1,548 @@
+[
+   {
+      "phrase" : "སྲིད་པའི་རྩ་བ་ཕྲ་རྒྱས། ཞེས",
+      "toc" : "",
+      "last" : "5.1.1",
+      "note" : "first words quoted in prose; rest of stanza at 1695",
+      "line" : 1683,
+      "first" : "5.1.1"
+   },
+   {
+      "first" : "5.1.2",
+      "line" : 1695,
+      "last" : "5.1.3",
+      "phrase" : null,
+      "toc" : "",
+      "note" : ""
+   },
+   {
+      "line" : 1697,
+      "toc" : "",
+      "phrase" : null,
+      "key" : "5.1.4",
+      "text" : "ཐེ་ཚོམ་ཡིན་ཏེ",
+      "note" : ""
+   },
+   {
+      "line" : 1699,
+      "toc" : "",
+      "key" : "5.1.4",
+      "phrase" : "དེ་དྲུག་ཀྱང",
+      "text" : "དེ་དྲུག་ཀྱང་",
+      "note" : ""
+   },
+   {
+      "first" : "5.2.1",
+      "line" : 1699,
+      "note" : "",
+      "toc" : "",
+      "phrase" : "འདོད་ཆགས་དབྱེ་བས་བདུན་དུ་བཤད",
+      "last" : "5.2.1"
+   },
+   {
+      "note" : "",
+      "last" : "5.2.4",
+      "phrase" : null,
+      "toc" : "",
+      "line" : 1703,
+      "first" : "5.2.2"
+   },
+   {
+      "toc" : "",
+      "phrase" : null,
+      "last" : "5.3.4",
+      "note" : "",
+      "first" : "5.3.1",
+      "line" : 1711
+   },
+   {
+      "phrase" : null,
+      "toc" : "",
+      "last" : "5.4.4",
+      "note" : "",
+      "line" : 1718,
+      "first" : "5.4.1"
+   },
+   {
+      "last" : "5.5.4",
+      "toc" : "",
+      "phrase" : null,
+      "note" : "",
+      "first" : "5.5.1",
+      "line" : 1723
+   },
+   {
+      "note" : "",
+      "last" : "5.6.4",
+      "toc" : "",
+      "phrase" : null,
+      "line" : 1732,
+      "first" : "5.6.1"
+   },
+   {
+      "note" : "",
+      "last" : "5.7.4",
+      "toc" : "",
+      "phrase" : null,
+      "first" : "5.7.1",
+      "line" : 1739
+   },
+   {
+      "first" : "5.8.1",
+      "line" : 1748,
+      "note" : "",
+      "last" : "5.8.4",
+      "toc" : "",
+      "phrase" : null
+   },
+   {
+      "line" : 1755,
+      "first" : "5.9.1",
+      "last" : "5.9.3",
+      "phrase" : null,
+      "toc" : "",
+      "note" : ""
+   },
+   {
+      "line" : 1759,
+      "first" : "5.9.4",
+      "note" : "unquoted 4th line, placed right after the 3 quoted lines",
+      "last" : "5.9.4",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "line" : 1765,
+      "first" : "5.10.1",
+      "last" : "5.10.2",
+      "phrase" : null,
+      "toc" : "",
+      "note" : ""
+   },
+   {
+      "line" : 1768,
+      "first" : "5.10.3",
+      "last" : "5.10.4",
+      "phrase" : null,
+      "toc" : "",
+      "note" : "unquoted lines, after the quoted two"
+   },
+   {
+      "first" : "5.11.1",
+      "line" : 1770,
+      "last" : "5.11.4",
+      "phrase" : null,
+      "toc" : "",
+      "note" : "stanza not treated; placed at end of previous section, before next section heading"
+   },
+   {
+      "first" : "5.12.1",
+      "line" : 1772,
+      "phrase" : null,
+      "toc" : "",
+      "last" : "5.12.4",
+      "note" : ""
+   },
+   {
+      "note" : "5.13 unquoted, placed before 5.14 quotation",
+      "last" : "5.14.4",
+      "toc" : "",
+      "phrase" : null,
+      "line" : 1779,
+      "first" : "5.13.1"
+   },
+   {
+      "last" : "5.18.4",
+      "toc" : "",
+      "phrase" : "གསུམ་པ་ལ་དངོས་དང",
+      "note" : "unquoted (5.17.1 only alluded at 1843); placed before next section heading",
+      "line" : 1784,
+      "first" : "5.15.1"
+   },
+   {
+      "line" : 1786,
+      "first" : "5.19.1",
+      "note" : "",
+      "toc" : "",
+      "phrase" : null,
+      "last" : "5.19.3"
+   },
+   {
+      "first" : "5.19.4",
+      "line" : 1790,
+      "note" : "",
+      "toc" : "",
+      "phrase" : "ལྷག་མ་རྣམས་འདིར་མི་དགེ་བའོ",
+      "last" : "5.19.4"
+   },
+   {
+      "first" : "5.20.1",
+      "line" : 1794,
+      "phrase" : null,
+      "toc" : "",
+      "last" : "5.20.4",
+      "note" : ""
+   },
+   {
+      "first" : "5.21.1",
+      "line" : 1799,
+      "toc" : "",
+      "phrase" : "གསུམ་པ་ནི། འོ་ན་ལུང་མ་བསྟན",
+      "last" : "5.21.4",
+      "note" : "unquoted; placed before next section"
+   },
+   {
+      "first" : "5.22.1",
+      "line" : 1801,
+      "last" : "5.22.4",
+      "toc" : "",
+      "phrase" : null,
+      "note" : ""
+   },
+   {
+      "last" : "5.23.4",
+      "toc" : "",
+      "phrase" : null,
+      "note" : "",
+      "line" : 1810,
+      "first" : "5.23.1"
+   },
+   {
+      "first" : "5.24.1",
+      "line" : 1817,
+      "note" : "unquoted; before next section heading",
+      "last" : "5.24.4",
+      "phrase" : null,
+      "toc" : ""
+   },
+   {
+      "line" : 1829,
+      "first" : "5.25.1",
+      "last" : "5.25.4",
+      "toc" : "",
+      "phrase" : null,
+      "note" : ""
+   },
+   {
+      "line" : 1834,
+      "first" : "5.26.1",
+      "last" : "5.26.3",
+      "phrase" : null,
+      "toc" : "",
+      "note" : ""
+   },
+   {
+      "toc" : "",
+      "phrase" : null,
+      "text" : "དུས་རྣམས་རྣམ་གཞག",
+      "key" : "5.26.4",
+      "note" : "",
+      "line" : 1837
+   },
+   {
+      "note" : "",
+      "toc" : "",
+      "phrase" : "གེགས་སུ་བྱེད",
+      "key" : "5.26.4",
+      "text" : "གེགས་སུ་བྱེད",
+      "line" : 1841
+   },
+   {
+      "line" : 1841,
+      "first" : "5.27.1",
+      "last" : "5.27.3",
+      "toc" : "",
+      "phrase" : "དེ་ཡང་ཇི་ལྟར་གཞན་མ་ཡིན",
+      "note" : "5.27.2-3 unquoted"
+   },
+   {
+      "note" : "",
+      "last" : "5.27.4",
+      "toc" : "",
+      "phrase" : "ཆོས་ཉིད་དག་ནི་ཟབ་པ་ཡིན",
+      "line" : 1843,
+      "first" : "5.27.4"
+   },
+   {
+      "toc" : "",
+      "phrase" : null,
+      "last" : "5.28.4",
+      "note" : "",
+      "line" : 1845,
+      "first" : "5.28.1"
+   },
+   {
+      "note" : "",
+      "last" : "5.29.4",
+      "phrase" : "སྡུག་བསྔལ་རྒྱུ་མཐོང་གོམས་པ་ཡིས",
+      "toc" : "",
+      "first" : "5.29.1",
+      "line" : 1852
+   },
+   {
+      "line" : 1852,
+      "first" : "5.30.1",
+      "note" : "5.30-5.31.2 unquoted, 5.31.3 quoted",
+      "phrase" : "ཟག་མེད་ཁམས་གསུམ་མཐའ་གསུམ་དང",
+      "toc" : "",
+      "last" : "5.31.4"
+   },
+   {
+      "line" : 1854,
+      "first" : "5.32.1",
+      "last" : "5.32.2",
+      "toc" : "",
+      "phrase" : "ཉོན་མོངས་ཕྲ་རྒྱས་བཅས་རྣམ་གཉིས",
+      "note" : ""
+   },
+   {
+      "line" : 1856,
+      "first" : "5.32.3",
+      "note" : "",
+      "toc" : "",
+      "phrase" : "རྨོངས་ལས་ཐེ་ཚོམ་དེ་ནས་ནི",
+      "last" : "5.33.4"
+   },
+   {
+      "last" : "5.34.4",
+      "phrase" : "ཕྲ་རྒྱས་སྤངས་པ་མ་ཡིན་དང",
+      "toc" : "",
+      "note" : "",
+      "line" : 1858,
+      "first" : "5.34.1"
+   },
+   {
+      "line" : 1860,
+      "first" : "5.35.1",
+      "last" : "5.38.4",
+      "phrase" : "དང་པོ་ནི། མདོ་ལས། ཟག་པ་དང",
+      "toc" : "",
+      "note" : "unquoted; placed where the zag pa passage begins"
+   },
+   {
+      "note" : "quoted before 5.39 (which is quoted at 1868)",
+      "ooo" : true,
+      "phrase" : "དེ་དག་འཇོག་བྱེད་ཟག་བྱེད་དང",
+      "toc" : "",
+      "last" : "5.40.4",
+      "first" : "5.40.1",
+      "line" : 1864
+   },
+   {
+      "first" : "5.39.1",
+      "line" : 1868,
+      "toc" : "",
+      "phrase" : null,
+      "last" : "5.39.4",
+      "note" : ""
+   },
+   {
+      "note" : "",
+      "phrase" : "དེ་དག་ཀུན་ཏུ་སྦྱོར་སོགས་ཀྱི",
+      "toc" : "",
+      "last" : "5.41.2",
+      "line" : 1873,
+      "first" : "5.41.1"
+   },
+   {
+      "line" : 1875,
+      "first" : "5.41.3",
+      "last" : "5.42.4",
+      "phrase" : null,
+      "toc" : "",
+      "note" : "unquoted; explained by this passage"
+   },
+   {
+      "ooo" : true,
+      "note" : "5.43.4 quoted early, 5.43.1-3 at 1886",
+      "phrase" : "སྒོ་དང་རྩ་བས་བསྡུས་ཕྱིར་གསུམ",
+      "toc" : "",
+      "text" : "སྒོ་དང་རྩ་བས་བསྡུས་ཕྱིར་གསུམ",
+      "key" : "5.43.4",
+      "line" : 1877
+   },
+   {
+      "first" : "5.44.1",
+      "line" : 1879,
+      "ooo" : true,
+      "note" : "before 5.43.1-3 (quoted later at 1886)",
+      "last" : "5.44.4",
+      "toc" : "",
+      "phrase" : null
+   },
+   {
+      "note" : "",
+      "last" : "5.43.3",
+      "phrase" : null,
+      "toc" : "",
+      "line" : 1886,
+      "first" : "5.43.1"
+   },
+   {
+      "note" : "",
+      "last" : "5.45.3",
+      "toc" : "",
+      "phrase" : null,
+      "line" : 1892,
+      "first" : "5.45.1"
+   },
+   {
+      "note" : "unquoted 4th line",
+      "phrase" : null,
+      "toc" : "",
+      "last" : "5.45.4",
+      "line" : 1896,
+      "first" : "5.45.4"
+   },
+   {
+      "first" : "5.46.1",
+      "line" : 1898,
+      "last" : "5.46.4",
+      "phrase" : null,
+      "toc" : "",
+      "note" : ""
+   },
+   {
+      "first" : "5.47.1",
+      "line" : 1905,
+      "toc" : "",
+      "phrase" : null,
+      "last" : "5.47.4",
+      "note" : ""
+   },
+   {
+      "last" : "5.49.2",
+      "toc" : "",
+      "phrase" : null,
+      "note" : "unquoted",
+      "first" : "5.48.1",
+      "line" : 1912
+   },
+   {
+      "line" : 1912,
+      "first" : "5.49.3",
+      "phrase" : "གཞན་ཡང་ཉོན་མོངས་དྲི་མ་དྲུག",
+      "toc" : "",
+      "last" : "5.50.2",
+      "note" : ""
+   },
+   {
+      "first" : "5.50.3",
+      "line" : 1912,
+      "note" : "unquoted, explained here",
+      "last" : "5.51.2",
+      "toc" : "",
+      "phrase" : "དེ་ཡང་སྒྱུ་རྒྱགས་གཉིས"
+   },
+   {
+      "line" : 1914,
+      "first" : "5.51.3",
+      "phrase" : null,
+      "toc" : "",
+      "last" : "5.52.4",
+      "note" : "unquoted"
+   },
+   {
+      "last" : "5.53.2",
+      "toc" : "",
+      "phrase" : "འདོད་དང་བསམ་གཏན་དང་པོ་ན",
+      "note" : "",
+      "line" : 1914,
+      "first" : "5.53.1"
+   },
+   {
+      "line" : 1914,
+      "first" : "5.53.3",
+      "note" : "",
+      "toc" : "",
+      "phrase" : "རྨུགས་རྒོད་རྒྱགས་པ་ཁམས་གསུམ་ན",
+      "last" : "5.53.4"
+   },
+   {
+      "line" : 1914,
+      "first" : "5.54.1",
+      "phrase" : "བདུན་པ་གང་དང་མཚུངས་པར་ལྡན་པ་ལ",
+      "toc" : "",
+      "last" : "5.58.4",
+      "note" : "unquoted; treats which consciousness/feeling accompanies"
+   },
+   {
+      "first" : "5.59.1",
+      "line" : 1920,
+      "toc" : "",
+      "phrase" : null,
+      "last" : "5.59.4",
+      "note" : ""
+   },
+   {
+      "last" : "5.60.3",
+      "toc" : "",
+      "phrase" : null,
+      "note" : "",
+      "first" : "5.60.1",
+      "line" : 1951
+   },
+   {
+      "first" : "5.60.4",
+      "line" : 1957,
+      "note" : "",
+      "toc" : "",
+      "phrase" : "གཉེན་པོ་སྐྱེས་པས་ཟད་པར་འགྱུར",
+      "last" : "5.60.4"
+   },
+   {
+      "line" : 1959,
+      "first" : "5.61.1",
+      "last" : "5.61.4",
+      "phrase" : "གཉེན་པོ་རྣམ་བཞི་སྤོང་བ",
+      "toc" : "",
+      "note" : ""
+   },
+   {
+      "line" : 1961,
+      "first" : "5.62.1",
+      "toc" : "",
+      "phrase" : null,
+      "last" : "5.63.4",
+      "note" : "unquoted"
+   },
+   {
+      "note" : "unquoted; nine yongs shes explained here",
+      "phrase" : "ཡོངས་ཤེས་ལ་དགུ་ཡོད་དེ",
+      "toc" : "",
+      "last" : "5.67.4",
+      "line" : 1961,
+      "first" : "5.64.1"
+   },
+   {
+      "note" : "glossed, nearly verbatim",
+      "last" : "5.68.4",
+      "toc" : "",
+      "phrase" : "བྲལ་ཐོབ་ཟག་མེད་གསར་དུ་སྐྱེས་པ",
+      "line" : 1963,
+      "first" : "5.68.1"
+   },
+   {
+      "note" : "",
+      "last" : "5.69.4",
+      "toc" : "",
+      "phrase" : null,
+      "first" : "5.69.1",
+      "line" : 1967
+   },
+   {
+      "phrase" : null,
+      "toc" : "",
+      "last" : "5.70.4",
+      "note" : "unquoted; commentary says ཞེས་གཏོང་ཐོབ་གསུངས",
+      "line" : 1972,
+      "first" : "5.70.1"
+   },
+   {
+      "block" : "5-a",
+      "line" : 1972,
+      "phrase" : "གནས་ལྔ་པའི་ཚིག་དོན་ལེགས་པར་བཤད་པའོ",
+      "toc" : "",
+      "note" : ""
+   }
+]
