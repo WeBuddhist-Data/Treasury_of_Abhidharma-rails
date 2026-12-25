@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།.md",
+                "file": "1-SOURCES/Commentaries/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།"
+              "title": "ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།"
             }
           }
         ],
@@ -101,7 +101,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 513.1221961975098
+    "width": 324.358097076416
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -221,6 +221,11 @@
   },
   "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།",
+    "0-INBOX/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།/མཚན་ཉིད་རྗེས་འབྲང་།-transcluded.md",
+    "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།.md",
+    "0-INBOX/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།/མཚན་ཉིད་རྗེས་འབྲང་།-transclusion-notes.md",
+    "0-INBOX/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།/རྩ་བ། མཚན་ཉིད་རྗེས་འབྲང་གི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/temp/TX-mtshan/units_g1.json.tmp.5064.6ae0df148c28",
     "0-INBOX/temp/TX-mtshan/REVIEW.md",
     "0-INBOX/temp/TX-mtshan/units-first/units_g4.json",
@@ -241,7 +246,6 @@
     "0-INBOX/temp/TX-tsn/units_c3-4.json",
     "0-INBOX/temp/TX-tsn/units_c3-4.json.tmp.21952.7e158381bb83",
     "0-INBOX/temp/TX-tsn/units_c4-4.json",
-    "0-INBOX/temp/TX-tsn/units_c4-3.json",
     "0-INBOX/temp/TX-tsn/toc-tree-new-numbers.md",
     "0-INBOX/temp/TX-tsn/toc-tree-OLD-numbers.md",
     "0-INBOX/temp/TX-tsn/BRIEF.md",
@@ -252,10 +256,6 @@
     "0-INBOX/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ།/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ། TOC notes.md",
     "0-INBOX/temp/TOC-kosha-tsn/parts/c4-4-notes.md",
     "0-INBOX/temp/TOC-kosha-tsn/parts/c1-3-notes.md",
-    "0-INBOX/temp/TOC-kosha-tsn/parts/c4-3-notes.md",
-    "0-INBOX/temp/TOC-kosha-tsn/parts/c3-4-notes.md",
-    "0-INBOX/temp/TOC-kosha-tsn/parts/c6-2-notes.md",
-    "0-INBOX/temp/TOC-kosha-tsn/parts/c4-2-notes.md",
-    "0-INBOX/temp/TOC-kosha-tsn/parts/c1-2-notes.md"
+    "0-INBOX/temp/TOC-kosha-tsn/parts/c4-3-notes.md"
   ]
 }
