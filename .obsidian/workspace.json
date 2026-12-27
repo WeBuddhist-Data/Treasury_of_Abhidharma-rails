@@ -210,15 +210,22 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "361a4f10cd0c6cb1",
   "lastOpenFiles": [
-    "0-INBOX/TOC",
     "1-SOURCES/Text/ཆོས་མངོན་པ་མཛོད།.md",
+    "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།.md",
+    "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་དཀའ་གནས་ལེགས་པར་བཤད་པ་ནོར་བུའི་བང་མཛོད།.md",
+    "0-INBOX/TOC/མཛོད་ཀྱི་འགྲེལ་པ་ཐུབ་བསྟན་ནོར་བུའི་གཏེར་མཛོད་དུས་གསུམ་རྒྱལ་བའི་བཞེད་དོན་ཀུན་གསལ། TOC Tree.md",
+    "0-INBOX/TOC/ཆོས་མངོན་རྒྱ་མཚོའི་སྙིང་པོ། TOC Tree.md",
+    "0-INBOX/TOC/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན། TOC Tree.md",
+    "0-INBOX/TOC/ཆོས་མངོན་པའི་མཛོད་ཀྱི་བཤད་པ། TOC Tree.md",
+    "0-INBOX/TOC/མཚན་ཉིད་རྗེས་འབྲང་། TOC Tree.md",
+    "0-INBOX/TOC/ཆོས་མངོན་པ་མཛོད་ཀྱི་དཀའ་གནས། TOC Tree.md",
+    "0-INBOX/TOC",
     "0-INBOX/ཆོས་མངོན་པ་མཛོད་ཀྱི་དཀའ་གནས་ལེགས་པར་བཤད་པ་ནོར་བུའི་བང་མཛོད།/ཆོས་མངོན་པ་མཛོད་ཀྱི་དཀའ་གནས།-transcluded.md",
     "1-SOURCES/Text/5tznhLk1",
     "Untitled 4.base",
     "Untitled 3.base",
-    "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་འགྲེལ་བཤད་མཚན་ཉིད་ཀྱི་རྗེས་སུ་འབྲང་བ།.md",
     "1-SOURCES/Commentaries/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།.md",
     "0-INBOX/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།/མངོན་པའི་རྒྱན།-transcluded.md",
     "0-INBOX/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན། TOC Tree.md",
@@ -230,7 +237,6 @@
     "0-INBOX/temp/TX-rgyan/units_c4-3.json",
     "0-INBOX/temp/TX-rgyan/units_c4-3.json.tmp.5064.bbce20daf099",
     "0-INBOX/temp/TX-rgyan/units_c2-2.json",
-    "0-INBOX/temp/TX-rgyan/units_c3-2.json",
     "0-INBOX/temp/TX-rgyan/BRIEF.md",
     "0-INBOX/temp/TX-rgyan/source-snapshot.md",
     "0-INBOX/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན།/ཆོས་མངོན་མཛོད་ཀྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་མངོན་པའི་རྒྱན། TOC notes.md",
@@ -241,12 +247,6 @@
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c6-2-notes.md",
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c1-1-notes.md",
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c4-2-notes.md",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/c8-1-notes.md",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/c3-1-notes.md",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/c6-1-notes.md",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/c2-1-notes.md",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/c7-1-notes.md",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/c4-1-notes.md",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/c5-1-notes.md"
+    "0-INBOX/temp/TOC-kosha-rgyan/parts/c8-1-notes.md"
   ]
 }
