@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/ཆོས་མངོན་པ་མཛོད།.md",
+                "file": "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་དཀའ་གནས་ལེགས་པར་བཤད་པ་ནོར་བུའི་བང་མཛོད།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཆོས་མངོན་པ་མཛོད།"
+              "title": "ཆོས་མངོན་པ་མཛོད་ཀྱི་དཀའ་གནས་ལེགས་པར་བཤད་པ་ནོར་བུའི་བང་མཛོད།"
             }
           }
         ]
@@ -161,6 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "1-SOURCES/Commentaries/ཆོས་མངོན་པ་མཛོད་ཀྱི་དཀའ་གནས་ལེགས་པར་བཤད་པ་ནོར་བུའི་བང་མཛོད།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -211,7 +212,9 @@
   },
   "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/TOC",
     "1-SOURCES/Text/ཆོས་མངོན་པ་མཛོད།.md",
+    "0-INBOX/ཆོས་མངོན་པ་མཛོད་ཀྱི་དཀའ་གནས་ལེགས་པར་བཤད་པ་ནོར་བུའི་བང་མཛོད།/ཆོས་མངོན་པ་མཛོད་ཀྱི་དཀའ་གནས།-transcluded.md",
     "1-SOURCES/Text/5tznhLk1",
     "Untitled 4.base",
     "Untitled 3.base",
@@ -244,7 +247,6 @@
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c2-1-notes.md",
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c7-1-notes.md",
     "0-INBOX/temp/TOC-kosha-rgyan/parts/c4-1-notes.md",
-    "0-INBOX/temp/TOC-kosha-rgyan/parts/c5-1-notes.md",
-    "0-INBOX/temp/TOC-kosha-rgyan/BRIEF.md"
+    "0-INBOX/temp/TOC-kosha-rgyan/parts/c5-1-notes.md"
   ]
 }
